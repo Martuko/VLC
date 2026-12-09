@@ -1,7 +1,6 @@
 # Simulación de un Sistema VLC en una Nave Industrial Metalmecánica de Alta EMI
 
 **Proyecto 2 · Comunicaciones por Luz Visible para Industrias Inteligentes**    
-**Semestre:** 2026
 
 **Simulador 3D en el navegador:** abre `docs/index.html` o publícalo con GitHub Pages (ver más abajo). Permite mover un AGV por la nave, cambiar polvo, calor, luz ambiente, operarios, tasa, filtro, FEC y receptor, desplegar un **panel dinámico de gráficos (`E2–E11`)** debajo del modelo 3D y comparar en vivo con Wi-Fi bajo interferencia electromagnética.
 
